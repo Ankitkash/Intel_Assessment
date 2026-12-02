@@ -41,7 +41,7 @@ your-folder/
 └── Intel_Assessment_Dec_2026/
     ├── WaferMap_train.pkl        (8,000 wafers)
     ├── WaferMap_test.pkl         (2,000 wafers)
-    └── results/                  (created automatically when the notebook runs)
+    └── TakeHomeAssessment.docx
 ```
 
 The folder name must be spelled exactly `Intel_Assessment_Dec_2026`. If the data files are not found, the first code cell stops with a message.
